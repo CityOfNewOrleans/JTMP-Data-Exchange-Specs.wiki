@@ -7,6 +7,7 @@ The Date-Time and Location for the Offense and the Arrest have been added to the
 The extension schema has been updated to include the below changes.
  
 a.	Lines 31 –  42, 150 – 154: IncidentAugmentation to include Offense
+
 b.	Lines 43 – 54,  155 – 159: LocationAugmentation to include CrossStreetIntersectionCode
 
 Mapping spreadsheet and sample XML file have been updated accordingly. 
