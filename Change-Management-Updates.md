@@ -1,5 +1,42 @@
 Welcome to the JTMP-Data-Exchange-Specs wiki!
 
+# Schema Revisions - 4/28/25
+## Booking and Release
+A new element, CourtType has been added at the charge level of the booking message to identify which court will hear each charge. This addition will support improved sorting and routing of booking messages to the appropriate courts. This will or will not be a mandatory field. 
+
+Courts included:
+* Criminal District Court (CDC)
+* Municipal and Traffic Court of New Orleans (MTCNO) (pending confirmation)
+* Juvenile Court (Juv)
+
+**Rationale**:
+This change was initiated to make it easier for booking messages to be pulled and processed by the specific court that will ultimately hear the case. Rather than relying on external assumptions or manual sorting, the court assignment will be designated by charge within the new Jail Management System.
+
+**Example XML Snippet:**
+
+                <nola-ext:ChargeAugmentation>
+                    <nola-ext:ChargeLIBRSCode>String</nola-ext:ChargeLIBRSCode>
+                    <nola-ext:ChargeKey>String</nola-ext:ChargeKey>
+                    <nola-ext:StatewideArrestTrackingNumber>String</nola-ext:StatewideArrestTrackingNumber>
+                    <nola-ext:StatewideATNChargeSequenceID>String</nola-ext:StatewideATNChargeSequenceID>
+                    <nola-ext:JMSChargeNumber>String</nola-ext:JMSChargeNumber>
+                    <nola-ext:CourtType>JUV</nola-ext:CourtType>
+                </nola-ext:ChargeAugmentation>
+Action Required:
+* Update your schemas to the most recent version on GitHub
+* Publisher (JMS) add mapping to the CourtType element, using the field that indicates "Court" at the time of booking
+* Subscribers review and update integrations and validation schemas that parse booking messages. Add to processing of charge data as necessary, to present relevant charges to your users. 
+* Update documentation and workflows accordingly.
+* Questions and Support: Please reach out to Jim, Nicole or AB for any technical guidance or assistance with testing
+
+## Arrest Report
+Development work on publishing Arrest information has revealed a need for the following changes to the specification:
+1.	Added two more types of Person information - Incidentparticipant and OtherInvlovedPerson - 0 .. Infinity Cardinatility
+2.	Changed the cardinality of ArrestSubject to 0..Infinity
+3.	Added a field for Type of person
+
+
+
 # Schema Revisions - 2/13/25
 The following changes have been requested by developers or stakeholders and have been merged into the JTMP Message Exchange specifications. Please pull down the latest versions of these schemas an incorporate them into your projects. 
 ## Booking and Release
