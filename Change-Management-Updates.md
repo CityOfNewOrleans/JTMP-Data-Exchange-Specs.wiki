@@ -10,6 +10,7 @@ The following updates were published on 5/14/2025:
 * Fixed Replaced ChargeInstrument with nola-ext:ChargeAffidavit
 
 ## CaseUpdates
+See Commit [5354344](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/commit/5354344c3f2157eeb05044aa6303e0f33663366d)
 
 *  Relaxed cardinality of CaseJudge and CaseProsecutingAttorney to allow add and delete in the same message
 
