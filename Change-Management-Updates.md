@@ -1,17 +1,38 @@
 Welcome to the JTMP-Data-Exchange-Specs wiki!
 
-# Schema Revisions - Requested, 4/29/25
+# Schema Revisions - 5/14/2025
+## Booking and Release
+Municipal Court is a subscriber to Booking and Release messages. It was determined that schema updates were necessary to correctly identify Court of Jurisdiction at the Charge level. In addition, MCTNO needs Affidavit# (local term for a Citation# or Ticket# - the instrument for alleging a local ordinance or traffic violation). 
+
+The following updates were published on 5/14/2025:
+* Replaced Incident number with Charge Identification, Added Citation number and Message Operation Code to Booking exchange
+
+* Fixed Replaced ChargeInstrument with nola-ext:ChargeAffidavit
+
+## CaseUpdates
+
+*  Relaxed cardinality of CaseJudge and CaseProsecutingAttorney to allow add and delete in the same message
+
+* Added ChargeKey to Bond Update message type<hr>
+
+
+# Schema Revisions - 5/1/2025
 ## Court Event
 Two changes have been identified to facilitate implementation: 
 1. Add Defendent Class to Court Event, to distinguish hearing attendee on multiple defendant cases. 
 The CaseDefendantParty will be reused from the Case Initiation exchange. See https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/blob/main/schemas/CaseInitiation_iepd/examples/CaseInitiation_Annotated.xml#L67 for the exmaple. 
 
 ### Example XML Snippets:
-1. Add MessageOperationsCodes to Court Event to clearly communicate added, updated (moved, rescheduled, continuance), or deleted (cancelled) hearing events. 
+Add MessageOperationsCodes to Court Event to clearly communicate added, updated (moved, rescheduled, continuance), or deleted (cancelled) hearing events. 
+
 The MessageOperationsCodes from the CaseUpdates exchanges will be added to the schema:
+
 	<nola-ext:MessageOperationCode structures:id="add">add</nola-ext:MessageOperationCode>
+
 	<nola-ext:MessageOperationCode structures:id="delete">delete</nola-ext:MessageOperationCode>
+
 	<nola-ext:MessageOperationCode structures:id="update">update</nola-ext:MessageOperationCode>
+
 See https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/blob/main/schemas/CaseUpdates_iepd/examples/EntityUpdate_example.xml for an example. 
 
 ### Actions Required:
