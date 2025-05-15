@@ -10,7 +10,7 @@ The following updates were published on 5/14/2025:
 * Moved Incident Item Number to the Charge level. 
 * Added Citation number (nola-ext:ChargeAffidavit) to Booking exchange
 * Added MessageOperationCode to facilitate Booking updates (i.e., for situations when SID/ATN are added after booking is complete)
-See [!Implementation Guidance for Case Update Exchanges](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/blob/main/schemas/CaseUpdates_iepd/artifacts/Implementation%20Guidance.md) for an explanation of the use of those codes. 
+See [Implementation Guidance for Case Update Exchanges](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/blob/main/schemas/CaseUpdates_iepd/artifacts/Implementation%20Guidance.md) for an explanation of the use of those codes. 
 
 ## CaseUpdates
 See Commit [5354344](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/commit/5354344c3f2157eeb05044aa6303e0f33663366d)
