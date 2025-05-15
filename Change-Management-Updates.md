@@ -2,6 +2,8 @@ Welcome to the JTMP-Data-Exchange-Specs wiki!
 
 # Schema Revisions - 5/14/2025
 ## Booking and Release
+See Commit [5354344](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/commit/5354344c3f2157eeb05044aa6303e0f33663366d)
+
 Municipal Court is a subscriber to Booking and Release messages. It was determined that schema updates were necessary to correctly identify Court of Jurisdiction at the Charge level. In addition, MCTNO needs Affidavit# (local term for a Citation# or Ticket# - the instrument for alleging a local ordinance or traffic violation). 
 
 At the time of Booking, OPSO deputies will add CourtType (MCTNO or CDC), Item Number, and Affidavit Number (if applicable) to each Charge in the Beacon JMS.
@@ -13,7 +15,7 @@ The following updates were published on 5/14/2025:
 See [Implementation Guidance for Case Update Exchanges](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/blob/main/schemas/CaseUpdates_iepd/artifacts/Implementation%20Guidance.md) for an explanation of the use of those codes. 
 
 ## CaseUpdates
-See Commit [5354344](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/commit/5354344c3f2157eeb05044aa6303e0f33663366d)
+See Commit [3e5aca4](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/commit/3e5aca4fe51a81992096e081f84086b1ed1018d4)
 
 *  Relaxed cardinality of CaseJudge and CaseProsecutingAttorney to allow add and delete in the same message
 * Added ChargeKey to Bond Update message type<hr>
