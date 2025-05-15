@@ -26,10 +26,10 @@ See Commit [3e5aca4](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Spec
 Two changes have been identified to facilitate implementation: 
 1. Add Defendent Class to Court Event, to distinguish hearing attendee on multiple defendant cases. 
 The CaseDefendantParty will be reused from the Case Initiation exchange. See https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/blob/main/schemas/CaseInitiation_iepd/examples/CaseInitiation_Annotated.xml#L67 for the exmaple. 
+1. Add MessageOperationsCodes to Court Event to clearly communicate added, updated (moved, rescheduled, continuance), or deleted (cancelled) hearing events. 
+
 
 ### Example XML Snippets:
-Add MessageOperationsCodes to Court Event to clearly communicate added, updated (moved, rescheduled, continuance), or deleted (cancelled) hearing events. 
-
 The MessageOperationsCodes from the CaseUpdates exchanges will be added to the schema:
 
 	<nola-ext:MessageOperationCode structures:id="add">add</nola-ext:MessageOperationCode>
@@ -48,6 +48,8 @@ See https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/blob/main/schem
 
 # Schema Revisions - 4/28/25
 ## Booking and Release
+See Commit [8278133](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/commit/8278133d81918ec098b53fb33c8d52b17590bd73)
+
 A new element, CourtType has been added at the charge level of the booking message to identify which court will hear each charge. This addition will support improved sorting and routing of booking messages to the appropriate courts. This will or will not be a mandatory field. 
 
 Courts included:
