@@ -9,7 +9,7 @@ Municipal Court is a subscriber to Booking and Release messages. It was determin
 At the time of Booking, OPSO deputies will add CourtType (MCTNO or CDC), Item Number, and Affidavit Number (if applicable) to each Charge in the Beacon JMS.
 
 The following updates were published on 5/14/2025:
-* Moved Incident Item Number to the Charge level. 
+* Moved Incident Item Number to the Charge level (j:ChargeIdentification). 
 * Added Citation number (nola-ext:ChargeAffidavit) to Booking exchange
 * Added MessageOperationCode to facilitate Booking updates (i.e., for situations when SID/ATN are added after booking is complete)
 See [Implementation Guidance for Case Update Exchanges](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/blob/main/schemas/CaseUpdates_iepd/artifacts/Implementation%20Guidance.md) for an explanation of the use of those codes. 
