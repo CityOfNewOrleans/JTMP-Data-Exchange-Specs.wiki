@@ -1,5 +1,14 @@
 Welcome to the JTMP-Data-Exchange-Specs wiki!
 
+# Schema Revisions - 6/11/2025
+## Arrest Report
+Mark43 discovered several changes need to properly publish an Arrest Report. A summary of the changes requested by Mark43 and incorporated in the current version of the [Arrest Report](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/tree/main/schemas/ArrestReport_iepd) Message Specification: 
+
+1. Supports codefendants and complainant People using InvolvedPersons and ArrestSubjects nodes
+1. Captures the level of involvement of the different arrest subjects
+1. Accepts multiple documents/attachments
+1. Supports multiple external offenses/incidents
+
 # Schema Revisions - 5/14/2025
 ## Booking and Release
 See Commit [5354344](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/commit/5354344c3f2157eeb05044aa6303e0f33663366d)
