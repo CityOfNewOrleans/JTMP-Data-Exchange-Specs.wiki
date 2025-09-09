@@ -2,12 +2,12 @@ Welcome to the JTMP-Data-Exchange-Specs wiki!
 
 # Schema Updates - 9/5/2025
 ## Case Initiation and Case Update
-1. Added CourtDispositionCode, CourtDispositionText, and CourtDispositionDate to both Case Initiation and Case Updates
+Added CourtDispositionCode, CourtDispositionText, and CourtDispositionDate to both Case Initiation and Case Updates
 Any time a charge on an existing case is disposed or amended, a CaseUpdate message will include Disposition details. 
 See https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/pull/54 for details. 
 
 ## Booking and Release
-1. Added a MessageOperationCode tag to Booking and Release, to support scenarios where it is necessary to update a Booking after it is sent, and before First Appearance.
+Added a MessageOperationCode tag to Booking and Release, to support scenarios where it is necessary to update a Booking after it is sent, and before First Appearance.
 This is not a schema change. Similar to [Case Updates](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/blob/main/schemas/CaseUpdates_iepd/CaseUpdates.md), this code is a metadata tag that communicates specifically information that is added, deleted or updated in a Booking update. See [Implementation Guidance](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/blob/main/schemas/CaseUpdates_iepd/artifacts/Implementation%20Guidance.md) for a detailed discussion and examples. 
 
 
