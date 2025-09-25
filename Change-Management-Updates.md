@@ -1,5 +1,9 @@
 Welcome to the JTMP-Data-Exchange-Specs wiki!
 
+# Schema Update - 9/25/2025
+## Charge Filing
+Item# needs to be represented at the Charge level. This schema change moves the element j:Arrest/nola-ext:ArrestAugmentation/nola-ext:ArrestIncident/nc:ActivityIdentification/nc:IdentificationID under the </j:ArrestCharge> node so that each filed charge will reflect the Item# that was originally associated with that charge at Booking. 
+
 # Schema Updates - 9/5/2025
 ## Case Initiation and Case Update
 Added CourtDispositionCode, CourtDispositionText, and CourtDispositionDate to both Case Initiation and Case Updates
