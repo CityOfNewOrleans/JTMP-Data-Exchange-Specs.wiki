@@ -6,7 +6,7 @@ Item# needs to be represented at the Charge level. This schema change moves the 
 
 It also clarifies how the DA communicates to the Court the preferred order of filed charges, to be listed on the case. JMSChargeNumber has been replaced in the specification with ChargeSequenceID
 
-Here is a snippet from the updated ![example](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/blob/main/schemas/ChargeFiling_iepd/examples/ChargeFiling.xml) , illustrating how the charge number, per the DA's order of charges, will look:
+Here is a snippet from the updated [example](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/blob/main/schemas/ChargeFiling_iepd/examples/ChargeFiling.xml) , illustrating how the charge number, per the DA's order of charges, will look:
 <img width="562" height="238" alt="image" src="https://github.com/user-attachments/assets/73265e84-8db7-47a8-8b91-262a7feef829" />
 
 And a snippet illustrating Item# properly communicated at the Charge level (it was previously at the overall Case level):
