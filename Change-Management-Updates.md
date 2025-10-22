@@ -1,9 +1,14 @@
 Welcome to the JTMP-Data-Exchange-Specs wiki!
 
 # Multiple Minor Updates - 10/22/2025
-•	The Booking XML from the AS400 now includes the Telephone number. It has been in the schema specification, we had not been mapping it from the source data to the XML. That was corrected on ____ so your inbound Booking XML will now include the telephone number, when available. 
-•	Booking XML also now includes both StreetAddressFullText and AddressFullText. StreetAddressFullText is now the street address line. AddressFullText includes Street address as well as city, state and zip. 
-•	The ChargeUpdate message now includes Person information, so that when a charge is updated the Court can also send any relevant updates to person information on the defendant or other parties. 
+## Booking and Release
+* The Booking XML from the AS400 now includes the Telephone number. It has been in the schema specification, we had not been mapping it from the source data to the XML. That was corrected on ____ so your inbound Booking XML will now include the telephone number, when available. 
+* Booking XML also now includes both StreetAddressFullText and AddressFullText. StreetAddressFullText is now the street address line. AddressFullText includes Street address as well as city, state and zip. 
+## Case-Case Updates Schema - data added to the ChargeUpdate message type
+* All of the CaseUpdate message schema messages are based on the Case Initiation message schemas - the only difference is that certain extension elements are commented out in certain messages.  Nola-ext:PersonAugmentation was previously allowed only in the BondUpdate and EntityUpdate messages
+This change adds it to the CaseActivityUpdate and ChargeUpdate messages. 
+* As a result, when a charge or case status is updated, the Court can also send any relevant updates to person information on the defendant or other parties. 
+* See https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/commit/92d55da2e0933d8172d804cf2fc00af081c392bb for details. 
 
 # Schema Update - 9/25/2025
 ## Charge Filing - Item# and Charge Number at the Charge Level. 
