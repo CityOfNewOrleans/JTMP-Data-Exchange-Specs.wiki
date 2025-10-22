@@ -1,5 +1,10 @@
 Welcome to the JTMP-Data-Exchange-Specs wiki!
 
+# Multiple Minor Updates - 10/22/2025
+•	The Booking XML from the AS400 now includes the Telephone number. It has been in the schema specification, we had not been mapping it from the source data to the XML. That was corrected on ____ so your inbound Booking XML will now include the telephone number, when available. 
+•	Booking XML also now includes both StreetAddressFullText and AddressFullText. StreetAddressFullText is now the street address line. AddressFullText includes Street address as well as city, state and zip. 
+•	The ChargeUpdate message now includes Person information, so that when a charge is updated the Court can also send any relevant updates to person information on the defendant or other parties. 
+
 # Schema Update - 9/25/2025
 ## Charge Filing - Item# and Charge Number at the Charge Level. 
 Item# needs to be represented at the Charge level. This schema change moves the element j:Arrest/nola-ext:ArrestAugmentation/nola-ext:ArrestIncident/nc:ActivityIdentification/nc:IdentificationID under the </j:ArrestCharge> node so that each filed charge will reflect the Item# that was originally associated with that charge at Booking. 
