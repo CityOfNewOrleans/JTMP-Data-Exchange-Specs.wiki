@@ -1,6 +1,6 @@
 Welcome to the JTMP-Data-Exchange-Specs wiki!
 
-#CourtEvent schema changes to better process hearing updates - 12/2/2025. 
+# CourtEvent schema changes to better process hearing updates - 12/2/2025. 
 
 Our partners have communicated the need for additional court event data, to help manage updates when dates, locations, or hearing types are changed in the court CMS.  JTMP’s Change Management process has approved two additions to the [CourtEvent](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/tree/main/schemas/CourtEvent_iepd) schemas, and data exchange specification: 
 
