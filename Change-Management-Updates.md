@@ -1,5 +1,14 @@
 Welcome to the JTMP-Data-Exchange-Specs wiki!
 
+#CourtEvent schema changes to better process hearing updates - 12/2/2025. 
+
+Our partners have communicated the need for additional court event data, to help manage updates when dates, locations, or hearing types are changed in the court CMS.  JTMP’s Change Management process has approved two additions to the [CourtEvent](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/tree/main/schemas/CourtEvent_iepd) schemas, and data exchange specification: 
+
+1)	Add EventID, your unique identifier for the hearing
+2)	Add HearingTypeID, the code that corresponds to a HearingName in the [court event lookup table](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/tree/main/shared%20code%20lists).
+
+Check back here for details as the implementation proceeds. 
+
 # Multiple Minor Updates - 10/22/2025
 ## Booking and Release
 * The Booking XML from the AS400 now includes the Telephone number. It has been in the schema specification, we had not been mapping it from the source data to the XML. That was corrected on ____ so your inbound Booking XML will now include the telephone number, when available. 
