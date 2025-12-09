@@ -1,6 +1,16 @@
 Welcome to the JTMP-Data-Exchange-Specs wiki!
 
 # CourtEvent schema changes to better process hearing updates - 12/2/2025. 
+## CourtEvent udpates have been posted. 
+https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/tree/main/schemas/CourtEvent_iepd.
+Summary of updates: 
+* Added CourtEventSequenceID element to the JXDM domain schema as a string type with documentation. 
+This is an Integer, and is Mandatory
+* Added CourtEventTypeText element to the NOLA extension schema as a string type with documentation. 
+This is an Integer, and is Mandatory
+* Updated example XML to demonstrate usage of both new elements
+* Modified wantlist.xml to include the new CourtEventSequenceID element
+* Updated binary artifacts (Excel mapping spreadsheet and ZIP subset)
 
 Our partners have communicated the need for additional court event data, to help manage updates when dates, locations, or hearing types are changed in the court CMS.  JTMP’s Change Management process has approved two additions to the [CourtEvent](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/tree/main/schemas/CourtEvent_iepd) schemas, and data exchange specification: 
 
