@@ -7,7 +7,7 @@ Summary of updates:
 * Added CourtEventSequenceID element to the JXDM domain schema as a string type with documentation. 
 This is an Integer, and is Mandatory
 * Added CourtEventTypeText element to the NOLA extension schema as a string type with documentation. 
-This is an Integer, and is Mandatory
+This is a String, and is Mandatory
 * Updated example XML to demonstrate usage of both new elements
 * Modified wantlist.xml to include the new CourtEventSequenceID element
 * Updated binary artifacts (Excel mapping spreadsheet and ZIP subset)
