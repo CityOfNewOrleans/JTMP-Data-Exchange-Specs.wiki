@@ -1,5 +1,10 @@
 Welcome to the JTMP-Data-Exchange-Specs wiki!
 
+# Add Item# to Case Initiation and CaseUpdates. 
+# Feb 3, 2026
+This schema change is in process
+Adding Item# helps downstream partners associate charges with the initial police reports. It is also one more piece of information to assist in linking Criminal cases to a Magistrate case when charges are filed. 
+
 # CourtEvent schema changes to better process hearing updates - 12/2/2025. 
 ## CourtEvent udpates have been posted. 
 https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/tree/main/schemas/CourtEvent_iepd.
