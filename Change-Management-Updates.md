@@ -1,7 +1,7 @@
 Welcome to the JTMP-Data-Exchange-Specs wiki!
 
 # Add Item# to Case Initiation and CaseUpdates. 
-# Feb 3, 2026
+## Feb 3, 2026
 This schema change is in process
 Adding Item# helps downstream partners associate charges with the initial police reports. It is also one more piece of information to assist in linking Criminal cases to a Magistrate case when charges are filed. 
 
