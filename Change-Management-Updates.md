@@ -1,9 +1,14 @@
 Welcome to the JTMP-Data-Exchange-Specs wiki!
 
-# Add Item# to Case Initiation and CaseUpdates. 
+# Updates to Case Initiation and CaseUpdates. 
 ## Feb 3, 2026
-This schema change is in process
-Adding Item# helps downstream partners associate charges with the initial police reports. It is also one more piece of information to assist in linking Criminal cases to a Magistrate case when charges are filed. 
+This schema change is in process. 
+Adding three additional pieces of information that will be passed along from Charge Filing messages, when a Criminal case is created:
+* Item#
+* Magistrate Number 
+* ChargeDispositionCode from the ChargeFiling IEPD - j:Arrest/j:ArrestCharge/nola-ext:ChargeAugmentation/nola-ext:ChargeDispositionCode
+
+We will post again when the versioned specifications are available. 
 
 # CourtEvent schema changes to better process hearing updates - 12/2/2025. 
 ## CourtEvent udpates have been posted. 
