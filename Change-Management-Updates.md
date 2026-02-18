@@ -1,6 +1,18 @@
 Welcome to the JTMP-Data-Exchange-Specs wiki!
 
+# Thursday, February 26: CourtEvent schema changes will be promoted to production 
+## CourtEvent udpates 
+The following schema updates have been tested by all vendors:  
+* Added CourtEventSequenceID element to the JXDM domain schema as a string type with documentation. 
+This is an Integer, and is Mandatory
+* Added CourtEventTypeText element to the NOLA extension schema as a string type with documentation. 
+
+All vendor partners have tested. 
+MCP will coordinate schema updates on the ESB and in all vendor partners' endpoint services/systems after close of business on Thursday, February 26, 2026. 
+
 # Updates to Case Initiation and CaseUpdates. 
+## Feb 3, 2026
+This schema change was posted to [CaseUpdates](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/tree/main/schemas/CaseUpdates_iepd) and [Case Initiation](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/tree/main/schemas/CaseInitiation_iepd) on February 4, 2026
 ## Feb 3, 2026
 This schema change is in process. 
 Adding three additional pieces of information that will be passed along from Charge Filing messages, when a Criminal case is created:
