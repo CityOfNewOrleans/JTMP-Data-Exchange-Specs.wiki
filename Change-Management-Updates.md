@@ -11,7 +11,7 @@ All vendor partners have tested.
 MCP will coordinate schema updates on the ESB and in all vendor partners' endpoint services/systems after close of business on Thursday, February 26, 2026. 
 
 # Updates to Case Initiation and CaseUpdates. 
-## Feb 3, 2026
+## Feb 6, 2026
 This schema change was posted to [CaseUpdates](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/tree/main/schemas/CaseUpdates_iepd) and [Case Initiation](https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/tree/main/schemas/CaseInitiation_iepd) on February 4, 2026
 ## Feb 3, 2026
 This schema change is in process. 
