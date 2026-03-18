@@ -1,5 +1,11 @@
 Welcome to the JTMP-Data-Exchange-Specs wiki!
 
+# March 18, 2026: 
+## CaseUpdates schema changes - Release Conditions sent in an EntityUpdate message.
+ReleaseConditions is a new element under Person - https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/commit/a979d25bc1b2b29a8c332c3df2f7c194f89bca5c
+
+Bail/Bond condition at the Charge level is deprecated (available in case court practices change in the future) - https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/commit/923fe5d0aa20fb8a58ae3c269054a829aced1763
+
 # Thursday, February 26: CourtEvent schema changes will be promoted to production 
 ## CourtEvent udpates 
 The following schema updates have been tested by all vendors:  
