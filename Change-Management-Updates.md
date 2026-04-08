@@ -7,6 +7,8 @@ ReleaseConditions is a new element under Person - https://github.com/CityOfNewOr
 Bail/Bond condition at the Charge level is deprecated (available in case court practices change in the future) - https://github.com/CityOfNewOrleans/JTMP-Data-Exchange-Specs/commit/923fe5d0aa20fb8a58ae3c269054a829aced1763
 
 # Thursday, February 26: CourtEvent schema changes will be promoted to production 
+Completed Friday morning: The Court Event schema deployment has been successfully completed.
+As of 07:35 CT, the ESB has resumed message transmission and normal message flow is now restored across all endpoints.
 ## CourtEvent udpates 
 The following schema updates have been tested by all vendors:  
 * Added CourtEventSequenceID element to the JXDM domain schema as a string type with documentation. 
